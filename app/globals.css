@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+/* ─── Design tokens ─────────────────────────────────────────────────────── */
+@theme inline {
+  /* Typography */
+  --font-display: var(--font-sora);
+  --font-sans:    var(--font-dm-sans);
+
+  /* Color system — light */
+  --color-surface:       #fafaf9;
+  --color-surface-muted: #f4f3f0;
+  --color-border:        #e5e3de;
+  --color-text:          #1a1917;
+  --color-text-muted:    #78716c;
+  --color-overlay:       rgba(0,0,0,0.06);
+
+  /* Color system — used as semantic aliases in dark mode */
+  --color-accent:  #2563eb;
+
+  /* Layout */
+  --max-w-gallery: 1140px;
+
+  /* Spacing extras */
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+
+  /* Radius */
+  --radius-card: 12px;
+  --radius-badge: 6px;
+
+  /* Easing */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ─── Dark mode overrides ────────────────────────────────────────────────── */
+.dark {
+  --color-surface:       #0f0e0d;
+  --color-surface-muted: #1a1917;
+  --color-border:        #2a2825;
+  --color-text:          #f5f4f0;
+  --color-text-muted:    #a8a29e;
+  --color-overlay:       rgba(255,255,255,0.05);
+}
+
+/* ─── Base styles ────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* ─── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 99px; }
+
+/* ─── Selection ──────────────────────────────────────────────────────────── */
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* ─── Focus ──────────────────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ─── Scroll lock (applied by useScrollLock) ─────────────────────────────── */
+html.scroll-locked {
+  overflow: hidden;
+  /* Prevent iOS Safari bounce from causing CLS */
+  position: fixed;
+  width: 100%;
+}
+
+/* ─── Bento grid ─────────────────────────────────────────────────────────── */
+/* Wrapped in @layer base so Lightning CSS does not fold grid-auto-rows into  */
+/* the grid shorthand and silently drop it during optimization.               */
+@layer base {
+  .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-flow: dense;
+    gap: 12px;
+  }
+
+  /* Base cell: 3:4 portrait aspect ratio */
+  .bento-grid > div {
+    aspect-ratio: 3 / 4;
+  }
+
+  /* row-span-2 cells are 2 row tracks + 1 gap tall */
+  .bento-grid > div.row-span-2 {
+    aspect-ratio: auto;
+  }
+
+  @media (max-width: 768px) {
+    .bento-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .bento-grid {
+      grid-template-columns: 1fr;
+      gap: 6px;
+    }
+  }
+}
+
+
+/* ─── Utility: prevent FOUC on theme load ─────────────────────────────────── */
+html:not(.dark):not(.light) {
+  visibility: hidden;
+}

@@ -1,338 +1,170 @@
 {
   "IMG_3852.heic": {
-    "title": "Harbour Bridge on The Rocks",
+    "title": "Approach",
     "description": "The frame felt like an arrival before anything actually happened.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "approach"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "approach"],
     "featured": false
   },
   "IMG_3868.heic": {
-    "title": "City View from Opera House",
+    "title": "Still Life",
     "description": "A quiet moment frozen in light — the kind you almost walk past without noticing.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "detail"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "detail"],
     "featured": false
   },
   "IMG_3928.heic": {
-    "title": "Saint Mary's Cathedral",
+    "title": "Cathedral",
     "description": "Scale took over the frame, turning the everyday walk into something ceremonial.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "architecture",
-      "cathedral"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["architecture", "cathedral"],
     "featured": false
   },
   "IMG_4438.heic": {
-    "title": "Darling Harbour",
+    "title": "Golden Hour",
     "description": "The city held its breath for a few minutes while the sky turned amber.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "golden-hour",
-      "urban"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["golden-hour", "urban"],
     "featured": true
   },
   "IMG_4594.heic": {
-    "title": "Sydney Tower Eye",
+    "title": "Geometry",
     "description": "Lines and shadows playing their daily game at the edge of the afternoon.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "architecture",
-      "abstract"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["architecture", "abstract"],
     "featured": false
   },
   "IMG_4653.heic": {
-    "title": "Bondi Station in the Morning",
+    "title": "Texture",
     "description": "Up close, ordinary surfaces reveal something worth looking at twice.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "detail",
-      "texture"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["detail", "texture"],
     "featured": false
   },
   "IMG_4530.heic": {
-    "title": "Opera House",
+    "title": "Gathering",
     "description": "A cluster of small gestures pulled the whole scene together.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "gathering"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "gathering"],
     "featured": false
   },
   "IMG_4735.heic": {
-    "title": "Sydney Town Hall",
+    "title": "Flow",
     "description": "Movement caught mid-thought — the city never quite stops.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "motion"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "motion"],
     "featured": false
   },
   "IMG_4763.heic": {
-    "title": "Sussex Street",
+    "title": "Avenue",
     "description": "The long perspective gave the street a rhythm of its own.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "urban"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "urban"],
     "featured": false
   },
   "IMG_4847.heic": {
-    "title": "Clovely Cliff's Edge",
+    "title": "Precipice",
     "description": "There was a sense of edge here, like one more step would change the picture entirely.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "minimal",
-      "architecture"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["minimal", "architecture"],
     "featured": false
   },
   "IMG_4883.heic": {
-    "title": "Chippendale",
+    "title": "Landmark",
     "description": "Some structures become orientation points long before they become memories.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "architecture",
-      "landmark"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["architecture", "landmark"],
     "featured": false
   },
   "IMG_4904.heic": {
-    "title": "Bondi Beach Sunrise",
+    "title": "Witness",
     "description": "The scene felt observed from the inside, as if the city was looking back for a moment.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "portrait"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "portrait"],
     "featured": false
   },
   "IMG_4990.heic": {
-    "title": "BDO building on Pitt Street",
+    "title": "Ascent",
     "description": "Everything in the composition seemed to pull upward at once.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "architecture",
-      "upward"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["architecture", "upward"],
     "featured": false
   },
   "IMG_4993.heic": {
-    "title": "Market Street",
+    "title": "Light Study",
     "description": "I followed the light around the corner and found this waiting.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "light",
-      "urban"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["light", "urban"],
     "featured": false
   },
   "IMG_5032.heic": {
-    "title": "Chippendale Sunset",
+    "title": "Negative Space",
     "description": "Sometimes what's missing from the frame is the whole point.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "minimal",
-      "abstract"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["minimal", "abstract"],
     "featured": false
   },
   "IMG_5039.heic": {
-    "title": "International Towers at Barangaroo",
+    "title": "Skyward",
     "description": "I tipped the camera up and let the sky finish the composition.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "sky",
-      "architecture"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["sky", "architecture"],
     "featured": false
   },
   "IMG_5132.heic": {
-    "title": "City View from Shelbourne Hotel",
+    "title": "Contrast",
     "description": "Dark against light. Noise against silence. The city is full of small tensions.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "contrast"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "contrast"],
     "featured": false
   },
   "IMG_5154.heic": {
-    "title": "Lilyfield",
+    "title": "Overcast",
     "description": "The flat sky softened everything, leaving just shape, tone, and mood.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "overcast",
-      "urban"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["overcast", "urban"],
     "featured": false
   },
   "IMG_5194.heic": {
-    "title": "Sydney Opera House view from Harbour Bridge",
+    "title": "Reflection",
     "description": "The puddle held the sky for a moment before a passing car erased it.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "reflection",
-      "urban"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["reflection", "urban"],
     "featured": false
   },
   "IMG_5200.heic": {
-    "title": "Harbour Bridge walk",
+    "title": "Crossing",
     "description": "A passing intersection of lines, movement, and timing made the frame click.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "crossing"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "crossing"],
     "featured": false
   },
   "IMG_5286.heic": {
-    "title": "Curious car at Randwick",
+    "title": "Detour",
     "description": "The better image was a few steps away from the route I meant to take.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "detour"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "detour"],
     "featured": false
   },
   "IMG_5367.heic": {
-    "title": "Customs House at Circular Quay",
+    "title": "Dusk",
     "description": "That last hour before the city switches from daylight to electricity.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "dusk",
-      "golden-hour"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["dusk", "golden-hour"],
     "featured": false
   },
   "IMG_5382.heic": {
-    "title": "Moon meets Opera House",
+    "title": "Pattern",
     "description": "Repetition becomes rhythm when you look long enough.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "pattern",
-      "architecture"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["pattern", "architecture"],
     "featured": false
   },
   "IMG_5421.heic": {
-    "title": "Queen Victoria Building",
+    "title": "Solitude",
     "description": "Alone in the frame — sometimes that's the most honest composition.",
-    "location": {
-      "name": "Sydney, Australia",
-      "lat": -33.8688,
-      "lng": 151.2093
-    },
-    "tags": [
-      "street",
-      "minimal"
-    ],
+    "location": { "name": "São Paulo, Brazil", "lat": -23.5505, "lng": -46.6333 },
+    "tags": ["street", "minimal"],
     "featured": false
   }
 }
